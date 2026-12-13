@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="550" height="340" alt="image" src="https://github.com/user-attachments/assets/1a42b3c1-21d0-427b-9037-00588bf42b6a" />
+  <img width="500" height="550" alt="image" src="https://github.com/user-attachments/assets/31cb67c8-f9b9-4eab-a908-5c2c1627f11d" />
+
 </p>
 
 <p align="center">
@@ -13,7 +14,7 @@
 <p align="center">    ♡    
   <a href="https://lip.atabook.org/" style="color: black; text-decoration: none;">
  s-ata
-  </a>    /
+  </a>    .
 </p>
 
 <p align="center">
