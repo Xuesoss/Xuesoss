@@ -12,11 +12,6 @@
 </p>
 
 <p align="center">    ♡    
-  <a href="https://lip.atabook.org/" style="color: black; text-decoration: none;">
- s-ata
-  </a>    .
-</p>
-
-<p align="center">
   huzz hmu
+  </a>    .
 </p>
