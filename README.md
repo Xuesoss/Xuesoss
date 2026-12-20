@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  '     lip̲     ℇʂ
+  '     leon̲     ℇʂ
 </p>
 
 <p align="center">
