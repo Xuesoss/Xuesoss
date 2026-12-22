@@ -1,5 +1,6 @@
-<p align="center">
-  <img width="500" height="550" alt="image" src="https://github.com/user-attachments/assets/31cb67c8-f9b9-4eab-a908-5c2c1627f11d" />
+<img width="736" height="709" alt="image" src="https://github.com/user-attachments/assets/62ed0720-3808-4b6a-a96f-1497996cb0b4" />
+
+
 
 </p>
 
@@ -12,6 +13,6 @@
 </p>
 
 <p align="center">    ♡    
-  huzz hmu
+  draw me stenny in straw
   </a>    .
 </p>
